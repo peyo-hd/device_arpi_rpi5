@@ -76,8 +76,8 @@ PRODUCT_PACKAGES += \
     android.hardware.graphics.mapper@4.0-impl.arpi \
     android.hardware.graphics.composer-service.arpi \
     android.hardware.camera.provider@2.5-external-service \
-    android.hardware.audio@4.0-impl \
-    android.hardware.audio.effect@4.0-impl \
+    android.hardware.audio@6.0-impl \
+    android.hardware.audio.effect@6.0-impl \
     android.hardware.audio.service \
     android.hardware.keymaster@3.0-impl \
     android.hardware.keymaster@3.0-service \
