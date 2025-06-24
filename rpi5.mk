@@ -94,6 +94,7 @@ PRODUCT_PACKAGES += \
     android.hardware.tv.hdmi.connection-service \
     android.hardware.tv.hdmi.cec-service \
     android.hardware.tv.hdmi.earc-service \
+    com.android.hardware.power \
     hwservicemanager \
     vndservicemanager
 
