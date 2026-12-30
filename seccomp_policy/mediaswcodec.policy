@@ -1,0 +1,2 @@
+# mesa counts the cpus when the graphics mapper locks a buffer in media.swcodec
+sched_getaffinity: 1

@@ -9,7 +9,7 @@
  Refer to http://source.android.com/source/building.html
 
   $ source build/envsetup.sh
-  $ lunch rpi5-bp1a-eng
+  $ lunch rpi5-bp4a-eng
   $ make ramdisk systemimage vendorimage
 
  Use -j[n] option with make, if build host has a good number of CPU cores.
@@ -17,8 +17,8 @@
 
 # Prepare sd card
  Partitions of the card should be set-up like followings.
-  p1  128MB for boot : Do fdisk, set W95 FAT32(LBA) & Bootable type, mkfs.vfat
-  p2 1152MB for /system : Do fdisk, new primary partition
+  p1  128MB for boot : Do fdisk, set W95 FAT32(LBA) & Bootable type, mkfs.vfat -n boot
+  p2 1280MB for /system : Do fdisk, new primary partition
   p3  128MB for /vendor : Do fdisk, new primary partition
   p4 remainings for /data : Do fdisk, mkfs.ext4
  Set volume label of /data partition as userdata

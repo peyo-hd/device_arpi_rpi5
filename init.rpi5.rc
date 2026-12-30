@@ -8,6 +8,8 @@ on init
     symlink /sdcard /mnt/sdcard
     symlink /sdcard /storage/sdcard0
 
+    mount tmpfs tmpfs /metadata nodev noexec nosuid mode=0771,uid=0,gid=1000
+
 on fs
     mount_all /vendor/etc/fstab.rpi5
 
