@@ -27,14 +27,14 @@ PRODUCT_MODEL := Raspberry Pi 5
 include frameworks/native/build/tablet-10in-xhdpi-2048-dalvik-heap.mk
 
 PRODUCT_PROPERTY_OVERRIDES += \
+    bluetooth.profile.hid.host.enabled=true \
     debug.drm.mode.force=1280x720 \
     gralloc.drm.kms=/dev/dri/card1 \
     ro.opengles.version=196609 \
     ro.hardware.vulkan=broadcom \
     ro.hardware.egl=mesa \
     ro.hdmi.device_type=4 \
-    wifi.interface=wlan0 \
-    ro.rfkilldisabled=1
+    wifi.interface=wlan0
 
 # application packages
 PRODUCT_PACKAGES += \
